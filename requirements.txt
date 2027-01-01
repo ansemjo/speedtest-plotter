@@ -32,15 +32,15 @@ markupsafe==3.0.2
     #   werkzeug
 psycopg2==2.9.13
     # via -r requirements.in
-python-dateutil==2.9.0.post0
+python-dateutil==4.0.0
     # via -r requirements.in
-six==1.17.0
-    # via python-dateutil
 sqlalchemy==1.4.54
     # via
     #   alembic
     #   dataset
 typing-extensions==4.14.1
     # via alembic
+tzdata==2026.6
+    # via python-dateutil
 werkzeug==3.1.9
     # via flask
